@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Clone Code') {
             steps {
-                git 'https://github.com/abhishek765/java_jenkins.git'
+                git 'https://github.com/abhishekwagh765/java_jenkins.git'
             }
         }
 
